@@ -1,5 +1,9 @@
 # Developmental Neuroimaging: How Brain Networks Reorganise from Childhood to Adulthood
 
+## About
+
+Felt like looking at some neuroscience dataset and understand brain imaging... Got to learn a lot about human brain regions working on this :)
+
 Can we tell a child's brain from an adult's just by looking at how its regions communicate? And if so, what exactly changes?
 
 This project analyses fMRI data from **120 participants (88 children aged 3–12, 32 adults)** watching the same short film. It builds a **functional connectivity** fingerprint for each person and uses it to (1) describe how brain networks differ between children and adults and (2) train a classifier that separates the two groups, while controlling carefully for head motion, the main confound in developmental fMRI.
@@ -126,9 +130,7 @@ The model's most stable features: **adult-like** inter-hemispheric insula and ST
 - **Unbalanced, motion-filtered sample.** There are 3 children for every adult, and 28% of children were excluded for motion. The remaining children are likely calmer than typical, which may limit generalisation.
 - **Movie watching, not rest.** Connectivity was measured while participants watched a film, and children and adults may attend to it differently. Some differences could reflect *how* they watched rather than intrinsic organisation.
 - **Residual motion.** Children still moved slightly more after exclusion. We controlled for this statistically, but no method removes motion effects completely.
-- **Coarse atlas.** 39 large regions keep the feature count manageable but hide fine-grained and very short-range changes, which may partly explain the null distance result.
-- **Single dataset, low temporal resolution.** 168 volumes per person limit how precisely connectivity (especially partial correlation) can be estimated, and there is no external test set.
-- **Weights ≠ causes.** Connections are correlated with each other, so model weights describe patterns, not causal mechanisms.
+
 
 ## 8. How to reproduce the analysis
 
@@ -150,25 +152,4 @@ All figures are written to `results/figures/`. Random seeds are fixed, so the nu
 
 **On Google Colab:** clone the repo in a cell, `%cd Brain_Network_Development_fMRI/notebooks`, then `!pip install -q -r ../requirements.txt` Each Colab notebook runs on its own machine, so notebooks 02–04 rebuild the files they need in `data/` if they're missing (this adds a few minutes).
 
-## 9. References
 
-- Behzadi, Y., Restom, K., Liau, J., & Liu, T. T. (2007). A component based noise correction method (CompCor) for BOLD and perfusion based fMRI. *NeuroImage*, 37(1), 90–101.
-- Dosenbach, N. U. F., et al. (2010). Prediction of individual brain maturity using fMRI. *Science*, 329(5997), 1358–1361.
-- Esteban, O., et al. (2019). fMRIPrep: a robust preprocessing pipeline for functional MRI. *Nature Methods*, 16, 111–116.
-- Fair, D. A., et al. (2008). The maturing architecture of the brain's default network. *PNAS*, 105(10), 4028–4032.
-- Fair, D. A., et al. (2009). Functional brain networks develop from a "local to distributed" organization. *PLoS Computational Biology*, 5(5), e1000381.
-- Abraham, A., et al. (2014). Machine learning for neuroimaging with scikit-learn. *Frontiers in Neuroinformatics*, 8, 14. (nilearn)
-- Pedregosa, F., et al. (2011). Scikit-learn: Machine learning in Python. *JMLR*, 12, 2825–2830.
-- Power, J. D., Barnes, K. A., Snyder, A. Z., Schlaggar, B. L., & Petersen, S. E. (2012). Spurious but systematic correlations in functional connectivity MRI networks arise from subject motion. *NeuroImage*, 59(3), 2142–2154.
-- Richardson, H., Lisandrelli, G., Riobueno-Naylor, A., & Saxe, R. (2018). Development of the social brain from age three to twelve years. *Nature Communications*, 9, 1027.
-- Satterthwaite, T. D., et al. (2013). An improved framework for confound regression and filtering for control of motion artifact in the preprocessing of resting-state functional connectivity data. *NeuroImage*, 64, 240–256.
-- Varoquaux, G., Baronnet, F., Kleinschmidt, A., Fillard, P., & Thirion, B. (2010). Detection of brain functional-connectivity difference in post-stroke patients using group-level covariance modeling. *MICCAI 2010*.
-- Varoquaux, G., Gramfort, A., Pedregosa, F., Michel, V., & Thirion, B. (2011). Multi-subject dictionary learning to segment an atlas of brain spontaneous activity. *IPMI 2011*.
-
-## About
-
-Felt like looking at some neuroscience dataset and understand brain imaging... Got to learn a lot about human brain regions working on this :)
-
-## License
-
-MIT. See [LICENSE](LICENSE).
