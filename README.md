@@ -42,9 +42,9 @@ Each notebook starts with its goal and ends with a summary table. Reusable code 
 
 ## 2. Research motivation
 
-Childhood is a period of major brain reorganisation. Studies from the late 2000s suggested that brain networks shift from being organised by **physical proximity** (nearby regions talk to each other) to being organised by **function** (distant regions working together) (Fair et al., 2009). Others showed that connectivity alone could predict an individual's brain maturity (Dosenbach et al., 2010).
+Childhood is a period of major brain reorganisation. Studies from the late 2000s suggested that brain networks shift from being organised by **physical proximity** (nearby regions talk to each other) to being organised by **function** (distant regions working together). Others showed that connectivity alone could predict an individual's brain maturity
 
-Soon after, it became clear that **head motion**, which is much larger in children, produces exactly the kind of connectivity differences that had been attributed to development (Power et al., 2012; Satterthwaite et al., 2013). So any developmental claim needs to show that it is **not just motion**. This project revisits these questions on a modern, openly available dataset with motion controlled at every step.
+Soon after, it became clear that **head motion**, which is much larger in children, produces exactly the kind of connectivity differences that had been attributed to development. So any developmental claim needs to show that it is **not just motion**. This project revisits these questions on a modern, openly available dataset with motion controlled at every step.
 
 ## 3. Dataset and original paper
 
