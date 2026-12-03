@@ -38,22 +38,6 @@ Children's head motion is higher and much more spread out than adults'. The dash
 
 Each square shows how in sync two brain regions are (red = more in sync, blue = opposite). The red blocks along the diagonal are brain networks. Both groups have a similar overall layout, but in adults the networks are more tightly connected inside, and the default mode network separates more from attention-related regions.
 
-![Within- and between-network connectivity](results/figures/02_within_between.png)
-
-Adults have clearly stronger connections **within** networks, even after accounting for motion. The difference **between** networks is smaller and less clear.
-
-### A simple model can tell children and adults apart
-
-![Classification accuracy across models](results/figures/03_classification_accuracy.png)
-
-Each dot is one test round. The dashed line is chance (50%).
-
-- Using only head motion: about **64%**, so motion alone isn't enough.
-- Using brain connectivity: about **94%**.
-- After removing the effect of motion: still about **86%**.
-
-So the model is picking up real differences in brain connectivity, not just who moved more.
-
 ### The mistakes make sense
 
 ![Model output vs. age](results/figures/04_prob_vs_age.png)
