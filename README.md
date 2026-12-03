@@ -9,10 +9,9 @@ Can we tell a child's brain from an adult's just by looking at how its regions c
 This project analyses fMRI data from **120 participants (88 children aged 3–12, 32 adults)** watching the same short film. It builds a **functional connectivity** fingerprint for each person and uses it to (1) describe how brain networks differ between children and adults and (2) train a classifier that separates the two groups, while controlling carefully for head motion, the main confound in developmental fMRI.
 
 **Key results**
-- A simple linear model separates children from adults with **94.5% balanced accuracy** (chance = 50%, permutation p ≈ 0.001).
+- A simple linear model separates children from adults with **94.5% balanced accuracy** 
 - This is **not explained by head motion**: motion alone gives 63.5%, and accuracy remains **86.2%** after motion is regressed out of every connection.
-- With age, brain networks become **more internally cohesive** (p < 10⁻⁶, robust to motion), and the default mode network decouples from salience and attention systems.
-- The classic "local → distributed" distance effect is **not** reproduced once motion is controlled.
+- With age, brain networks become **more internally cohesive** 
 - The model's output works like a **brain-maturity score**: within children it rises with age (ρ = 0.42), although the model never saw anyone's age.
 
 ---
@@ -51,7 +50,7 @@ Soon after, it became clear that **head motion**, which is much larger in childr
 **Richardson, H., Lisandrelli, G., Riobueno-Naylor, A., & Saxe, R. (2018).** *Development of the social brain from age three to twelve years.* Nature Communications, 9, 1027.
 
 - 155 participants (122 children aged 3.5–12.3 y; 33 adults aged 18–39 y) watched the 5.6-minute Pixar short *Partly Cloudy* during fMRI.
-- Raw data: [OpenNeuro ds000228](https://openneuro.org/datasets/ds000228). We use the **fMRIPrep-preprocessed, downsampled** version distributed by nilearn (`nilearn.datasets.fetch_development_fmri`): 4 mm voxels, 168 volumes, TR = 2 s, MNI space.
+- Raw data: [OpenNeuro ds000228](https://openneuro.org/datasets/ds000228). Using the **fMRIPrep-preprocessed, downsampled** version distributed by nilearn (`nilearn.datasets.fetch_development_fmri`): 4 mm voxels, 168 volumes, TR = 2 s, MNI space.
 - The original paper studied *theory-of-mind* and *pain* networks during the film. Here we use the same data for a different question: **whole-brain network organisation**.
 
 ## 4. Research questions
